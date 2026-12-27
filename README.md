@@ -1,106 +1,125 @@
-# Drone Path Planning with Dynamic Obstacles
+# Drone Path Planning Among Moving Obstacles
 
-___Disclaimer - The whole code is written by us from scratch. We have only used the libraries like NumPy's and Matplotlib's documentation as a references for function's use cases. We did use ChatGPT for conceptual understanding of Particle Filters as we were stuck why is it not detecting obstacles.___
+A simulated drone finds its way across a random 2-D map of houses, trees and moving birds. It plans with **A\* search** and checks its surroundings with a **particle-based obstacle check**. Everything runs in simulation; nothing here has been tested on a real drone.
 
-## Overview
+Abde Manaaf Ghadiali and Gehna Ahuja built it in fall 2024 for the AI Algorithms course of the Master's in Computer Science at George Washington University. It was later audited, tested and restructured, and this README describes that version.
 
-The goal of this project is to create a navigation system for drones that allows them to travel safely and efficiently from their starting point to their destination, even in environments that are constantly changing. This involves designing an intelligent algorithm that enables the drone to autonomously find its path while avoiding obstacles that might move or appear suddenly.
+![A drone flying around houses and trees while birds move](docs/figures/flight.gif)
 
----
+*A real run (seed 84, corrected rules). Purple dots are the particles the planner used when it accepted each cell.*
 
-## Software and Hardware Requirements
+## The problem
 
-- **Python Version**: Python 3.11.10
-- **Hardware**: A standard working laptop is sufficient.
+A drone must get from a start cell to a goal cell without entering a house or a tree, while birds wander at random. Classic grid search assumes that the map stands still. The project asks how far a simple search gets when it doesn't, and whether a cheap sampling check helps the drone avoid the birds.
 
-No external data sources are needed, but the images provided in the `Assets` folder are essential for the code to run properly.
+## Approach
 
----
+1. **Map.** A square grid of 10 to 29 cells per side with random roads, houses, trees and birds.
+2. **Search.** A\* over eight directions plus hovering. After each cell the search expands, every bird takes one random step.
+3. **Obstacle check.** Up to 100 particles are scattered around the search position. If more than half of them land on obstacles, the planner rejects the move.
+4. **Two sets of rules.** `original` repeats the course submission exactly. `corrected` fixes six bugs found in the audit.
 
-## Motivation for the Project
+The course documents called the search "D\*" and the check a "particle filter". The code is simpler than both, so this version uses plainer names. [Algorithms](docs/reports/algorithms.md) explains the difference.
 
-Drones are increasingly used for tasks like deliveries, surveillance, and rescue missions. However, real-world environments often include dynamic challenges, such as moving vehicles, people, or other drones. These conditions make it difficult for drones to plan a safe and efficient path.
+## Key results
 
-Many existing algorithms, like the basic A* pathfinding algorithm, work well in static environments but fail in dynamic and uncertain situations. To overcome this limitation, we combined the **Dynamic A* (D*) algorithm** with a **particle filter**:
+Each row is 1,000 seeded runs (seeds 0 to 999).
 
-- **Dynamic A* (D*)**: Extends A* to dynamically update paths in response to changes in the environment.
-- **Particle Filter**: Estimates the position and movement of obstacles, helping the drone adapt proactively to its surroundings.
+| Rules | Path found | 95% interval | Found paths that were shortest\* |
+|---|---|---|---|
+| Original | 584 (58.4%) | 55.3–61.4% | 536 of 584 |
+| Original, obstacle check off | 613 (61.3%) | 58.2–64.3% | 579 of 613 |
+| Corrected | 994 (99.4%) | 98.7–99.7% | 986 of 994 |
+| Corrected, obstacle check off | 998 (99.8%) | 99.3–100.0% | 998 of 998 |
 
-This combination ensures adaptability, efficiency, and robustness in navigating complex and changing environments.
+\* Compared with breadth-first search around houses and trees, ignoring birds.
 
----
+![Outcomes of 1,000 runs under each set of rules](docs/figures/outcomes.png)
 
-## Why This Approach Is Better
+- **Most original failures came from the test setup, not the search.** In 337 of 416 failed runs the goal was on an obstacle or in a row or column the drone could not enter.
+- **The jump to 99.4% is mostly a fairer test.** The corrected rules only set reachable-looking goals and place fewer house cells. It does not mean the planner became that much smarter.
+- **The obstacle check does not help.** Over 5,000 further seeds, 13.0% of original-rule paths met a bird with the check on, and 13.0% with it off. It also blocked some solvable maps.
 
-Our approach addresses the shortcomings of current methods in drone path planning:
+[Experiments and results](docs/reports/experiments.md) has the full tables.
 
-1. **Handling Dynamic Environments**:
-   D* allows the drone to update its path in real time as obstacles move or new ones appear.
+## Installation
 
-2. **Efficiency**:
-   Unlike computationally expensive approaches (e.g., reinforcement learning or deep learning), D* with particle filters balances real-time performance with computational efficiency.
+You need Python 3.11 or newer. The published results used Python 3.11 and the versions in `requirements.txt`.
 
-3. **Robustness**:
-   Combining D* with probabilistic estimates from particle filters ensures the drone handles unexpected changes more reliably than reactive or traditional algorithms.
+```bash
+git clone https://github.com/default741/drone-path-planning.git
+cd drone-path-planning
+python -m venv .venv
+```
 
-4. **Real-Time Adaptation**:
-   This approach recalculates paths dynamically, unlike pre-computed or slow-to-update methods, enabling safe and efficient navigation.
+Activate the environment with `.venv\Scripts\activate` on Windows or `source .venv/bin/activate` on macOS and Linux. Then install:
 
----
+```bash
+pip install -c requirements.txt -e ".[dev]"
+```
 
-## Accomplishments
+## Usage
 
-1. **D\* Algorithm Implementation**: Enables real-time path recalculations.
-2. **Particle Filter Integration**: Predicts nearby dynamic obstacles effectively.
-3. **Visualization Tool**: Provides a GUI to visualize drone navigation in real time.
+```bash
+# Plan one path and watch the flight
+drone-planner run --seed 84 --rules corrected
 
----
+# Save it instead (.gif for the flight; .png, .svg or .pdf for the plan)
+drone-planner run --seed 84 --rules corrected --no-show --save flight.gif
 
-## Measure of Success
+# Choose the map size, start and goal as ROW,COLUMN
+drone-planner run --seed 3 --rules corrected --grid-size 20 --start 0,0 --goal 19,19
 
-- The **D* algorithm** successfully recalculates paths when encountering dynamic obstacles.
-- The **particle filter** accurately predicts nearby obstacles in most cases.
-- After running the code 100 times:
-  - The optimal path was found **59 times**, indicating a strong foundation but with room for improvement.
+# Repeat one published experiment, or leave out --only to repeat them all
+drone-planner experiment experiments/experiments.toml --only original corrected
+```
 
----
+`run` uses the original rules unless told otherwise. It exits with 0 if it finds a path, 1 if it doesn't and 2 if the input is invalid. Experiments overwrite the files in `experiments/results`; use `--output` to write elsewhere.
 
-## Areas for Improvement
+## Testing
 
-While the system works efficiently, the particle filter occasionally struggles to detect obstacles accurately. Improving its prediction accuracy would further enhance navigation reliability.
+```bash
+pytest
+```
 
----
+One test replays 1,000 seeds and compares each scenario, path, bird movement and displayed particle cloud with a recording of the course code. The others cover moves, search, the obstacle check, map generation, input errors, experiments and the command line. See [Testing](docs/reports/testing.md).
 
-## How to Execute the Code
+## Project structure
 
-1. **Download the Repository**: Clone or download the repository to your local machine.
-2. **Set Up a Python Environment**:
-   Create a new Python environment with version 3.11.x.
-3. **Install Dependencies**:
-   Install the required packages using the `requirements.txt` file:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. **Run the Code**:
-   - Open the ```drone_path_planning.py``` file.
-   - For a single simulation, uncomment the ```main()``` function. This will visually show how the drone finds its path.
-   - To run multiple simulations, set the ```NUM_SIMULATIONS``` variable to the desired number and uncomment the ```run_simulation()``` function.
-   - Execute the code by running:
-        ```python
-        python drone_path_planning.py
-        ```
+```
+src/drone_planner/    the package: settings, map, drone, search, obstacle check, drawing, CLI
+tests/                tests, and the recorded results of the course version
+experiments/          experiment definitions (TOML) and saved results
+tools/                scripts that make the figures, the PDF and the recording
+docs/                 whitepaper, learning guide, reports, figures and course documents
+```
 
----
+## Limitations
 
-## Conclusion
+- The drone never replans in flight. The whole path is fixed before it leaves.
+- The obstacle check reads true positions from the simulator. There is no sensor noise.
+- The world is a flat grid with no wind, battery, size or speed, and the drone may slip diagonally between two obstacles that touch at a corner.
 
-This project demonstrates a practical solution for drone navigation in dynamic environments. By integrating D* and particle filters, we provide a system that adapts to uncertainties while maintaining efficiency. Future enhancements in obstacle prediction could make the approach even more robust and reliable.
+[Limitations and future work](docs/reports/limitations-and-future-work.md) lists the rest.
 
----
+## Documents
 
-## References
-1. To Understand D* Algorithm - https://www.cs.cmu.edu/~motionplanning/lecture/AppH-astar-dstar_howie.pdf
-2. To Understand Particle Filters -
-   - https://medium.com/@mathiasmantelli/particle-filter-part-1-introduction-fb6954bc12ec
-   - https://medium.com/@mathiasmantelli/particle-filter-part-2-intuitive-example-and-equations-0716223b862b
-3. To Understand what drone path planning means - https://arxiv.org/pdf/2006.04103 (After reading this research paper we chucked everything and just did the whole project from our own intuition.)
+- [Whitepaper](docs/whitepaper.md) ([PDF](docs/whitepaper.pdf))
+- [Learning guide](docs/learning-guide.md): every term explained, from basic to advanced
+- [Reports](docs/reports/README.md): problem, architecture, algorithms, experiments, testing, corrections, limitations
+- [Course proposal](docs/original/proposal_redacted.pdf) and [work statements](docs/original/work_statements_redacted.pdf), with student IDs removed
+
+## Credits
+
+According to the work statements that the team submitted:
+
+- **Abde Manaaf Ghadiali:** particle-filter code, drone agent, state-space design, search optimisation and refactoring.
+- **Gehna Ahuja:** environment and its display, the base search, and fixes to the particle filter.
+
+The authors state that they wrote the course code from scratch and used ChatGPT to understand particle filters. The later audit, restructuring, tests, experiments and documents were prepared with the AI assistant Claude Code.
+
+The project uses [NumPy](https://numpy.org) and [Matplotlib](https://matplotlib.org). Background reading is listed in the [whitepaper](docs/whitepaper.md#references).
+
+## Licence
+
+No licence has been chosen yet, so all rights stay with the authors.

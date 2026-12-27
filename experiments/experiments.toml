@@ -1,0 +1,56 @@
+# Experiments run seeds 0 to 999 unless they say otherwise.
+#   rules     starting rule set: "original" or "corrected"
+#   override  changes to single rules (see Rules in src/drone_planner/config.py)
+#   filter    false switches the particle-based obstacle check off
+
+[original]
+rules = "original"
+
+[original_no_filter]
+rules = "original"
+filter = false
+
+[corrected]
+rules = "corrected"
+
+[corrected_no_filter]
+rules = "corrected"
+filter = false
+
+# One fix at a time, on top of the original rules.
+
+[fix_border_cells]
+override = { allow_border_cells = true }
+
+[fix_placement]
+override = { place_on_free_cells = true }
+
+[fix_heuristic]
+override = { admissible_heuristic = true }
+
+[fix_houses]
+override = { separate_houses = true }
+
+# Larger runs on fresh seeds, to test whether the filter reduces meetings with birds.
+
+[bird_check_original]
+rules = "original"
+first_seed = 1000
+runs = 5000
+
+[bird_check_original_no_filter]
+rules = "original"
+filter = false
+first_seed = 1000
+runs = 5000
+
+[bird_check_corrected]
+rules = "corrected"
+first_seed = 1000
+runs = 5000
+
+[bird_check_corrected_no_filter]
+rules = "corrected"
+filter = false
+first_seed = 1000
+runs = 5000

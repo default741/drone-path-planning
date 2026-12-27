@@ -1,0 +1,1001 @@
+seed,grid_size,outcome,path_length,shortest_length,bird_encounters,expansions,flagged_with_bird,flagged_without_bird,passed_with_bird,passed_without_bird
+0,22,path found,4,4,0,5,0,0,0,22
+1,15,path found,3,3,0,4,0,0,0,23
+2,18,goal on a house or tree,,,0,217,2,63,30,1444
+3,20,goal in row or column 0,,,0,302,0,87,44,2162
+4,24,path found,22,22,0,102,0,0,11,762
+5,13,goal in row or column 0,,,0,103,0,14,22,611
+6,20,goal on a house or tree,,,0,237,1,102,33,1654
+7,25,path found,20,20,0,21,0,0,0,171
+8,13,path found,4,4,1,5,0,0,0,19
+9,11,path found,9,8,0,10,0,3,1,47
+10,19,goal in row or column 0,,,0,285,0,0,18,2162
+11,26,path found,12,11,0,13,0,0,1,98
+12,21,path found,16,16,0,17,0,0,0,113
+13,28,path found,14,14,0,20,0,0,1,149
+14,21,path found,6,6,0,7,0,0,2,52
+15,18,goal in row or column 0,,,0,345,0,0,32,2607
+16,19,goal on a house or tree,,,0,265,0,0,21,2000
+17,25,path found,10,10,0,11,0,0,1,81
+18,20,blocked by the filter,,34,0,84,0,62,16,550
+19,24,path found,20,20,2,21,0,0,5,151
+20,13,path found,6,6,1,7,0,1,5,38
+21,19,goal on a house or tree,,,0,473,1,73,32,3771
+22,14,path found,6,6,0,7,0,0,1,33
+23,29,path found,14,14,0,16,0,0,0,120
+24,12,path found,6,6,0,7,0,0,1,32
+25,14,goal on a house or tree,,,0,167,0,8,24,1166
+26,16,path found,7,7,0,8,0,0,0,57
+27,29,path found,19,19,0,23,0,0,3,169
+28,11,goal in row or column 0,,,0,98,1,40,16,600
+29,29,goal in row or column 0,,,0,696,0,0,35,5624
+30,15,path found,9,9,0,10,0,0,0,55
+31,28,path found,24,24,0,25,0,0,2,192
+32,21,path found,16,16,0,18,0,0,4,124
+33,17,path found,3,3,0,4,0,0,0,26
+34,11,walled off,,,0,1,0,0,0,0
+35,19,goal in row or column 0,,,0,287,0,0,38,2201
+36,15,path found,13,13,0,14,0,0,3,96
+37,25,goal on a house or tree,,,0,819,0,1,116,6435
+38,11,path found,1,1,0,2,0,0,0,5
+39,19,path found,3,3,0,4,0,0,0,13
+40,16,path found,3,3,0,4,0,0,1,22
+41,10,blocked by the filter,,3,0,1,0,3,0,0
+42,16,walled off,,,0,1,0,0,0,0
+43,14,goal in row or column 0,,,0,77,5,219,7,267
+44,13,goal in row or column 0,,,0,128,6,136,33,723
+45,21,path found,4,4,0,5,0,0,0,26
+46,15,path found,8,8,0,10,0,0,2,56
+47,17,walled off,,,0,1,0,0,0,0
+48,10,goal in row or column 0,,,0,1,0,1,0,0
+49,20,path found,14,14,0,15,0,1,0,82
+50,26,path found,36,13,0,201,8,592,13,950
+51,15,goal in row or column 0,,,0,201,1,178,20,1284
+52,21,path found,10,10,1,11,0,0,0,76
+53,15,goal in row or column 0,,,0,217,0,2,25,1554
+54,25,goal on a house or tree,,,0,727,0,1,68,5487
+55,23,path found,9,9,0,32,0,0,0,212
+56,14,path found,8,8,0,11,0,0,2,76
+57,25,goal on a house or tree,,,0,487,0,0,55,3750
+58,13,path found,13,6,0,30,6,54,4,132
+59,27,path found,8,8,0,10,0,0,4,57
+60,23,goal on a house or tree,,,0,399,0,200,46,2740
+61,13,path found,11,11,0,12,0,0,0,90
+62,28,goal on a house or tree,,,0,572,3,225,34,4104
+63,22,goal in row or column 0,,,0,389,1,73,60,2656
+64,14,goal on a house or tree,,,0,115,0,4,20,816
+65,24,path found,15,15,0,18,0,0,0,136
+66,29,path found,13,13,0,14,0,0,0,102
+67,13,path found,6,6,0,7,0,0,1,40
+68,28,path found,12,12,0,22,0,0,0,141
+69,21,walled off,,,0,1,0,2,0,0
+70,24,path found,21,21,2,39,0,0,8,255
+71,21,goal on a house or tree,,,0,327,0,0,58,2335
+72,29,goal on a house or tree,,,0,705,0,0,37,5603
+73,28,path found,13,13,0,20,0,0,0,140
+74,19,path found,6,6,0,7,0,0,0,47
+75,26,goal in row or column 0,,,0,1,0,0,0,0
+76,11,blocked by the filter,,10,0,1,0,1,0,0
+77,21,path found,13,13,0,14,0,0,7,89
+78,15,path found,2,2,0,3,0,0,0,16
+79,20,goal on a house or tree,,,0,359,2,83,64,2420
+80,25,path found,4,4,0,5,0,0,0,35
+81,13,path found,8,8,0,9,0,0,4,55
+82,13,goal on a house or tree,,,0,2,0,11,0,2
+83,28,goal in row or column 0,,,0,629,1,199,60,4793
+84,20,goal in row or column 0,,,0,369,0,66,44,2559
+85,20,path found,10,10,0,11,0,0,0,71
+86,10,goal on a house or tree,,,0,1,0,0,0,0
+87,16,path found,9,9,0,10,0,1,2,58
+88,10,goal in row or column 0,,,0,34,6,71,8,130
+89,29,path found,18,18,0,19,0,0,0,160
+90,28,path found,19,19,0,30,0,0,0,234
+91,28,path found,10,10,0,14,0,0,0,102
+92,20,path found,12,12,0,13,0,0,0,88
+93,15,path found,3,3,0,4,0,0,0,25
+94,28,goal on a house or tree,,,0,668,6,300,39,5005
+95,19,path found,1,1,0,2,0,0,0,8
+96,16,path found,3,3,0,4,0,0,0,24
+97,13,blocked by the filter,,16,0,76,0,22,15,460
+98,20,walled off,,,0,8,0,0,0,40
+99,11,path found,0,0,0,1,0,0,0,0
+100,18,path found,15,13,2,17,0,0,4,126
+101,21,path found,9,9,0,10,0,0,2,55
+102,10,blocked by the filter,,9,0,2,0,2,0,2
+103,17,goal on a house or tree,,,0,227,0,0,24,1683
+104,15,path found,6,6,0,7,0,0,0,48
+105,10,goal in row or column 0,,,0,64,1,31,16,383
+106,24,path found,13,13,0,14,0,0,0,102
+107,26,path found,12,12,0,14,0,0,0,86
+108,13,path found,9,9,0,10,0,0,2,65
+109,16,goal in row or column 0,,,0,205,0,5,17,1512
+110,10,goal in row or column 0,,,0,1,0,2,0,0
+111,22,goal on a house or tree,,,0,611,0,26,25,4449
+112,14,walled off,,,0,1,0,0,0,0
+113,15,path found,10,10,0,11,0,0,7,69
+114,20,path found,12,12,0,13,0,0,2,93
+115,28,path found,14,14,0,15,0,0,4,119
+116,27,path found,8,8,0,15,0,0,7,90
+117,24,path found,7,7,0,8,0,0,2,57
+118,10,path found,6,6,0,9,1,5,1,46
+119,12,path found,4,4,0,5,0,0,2,29
+120,17,path found,15,14,0,30,0,5,7,210
+121,12,goal on a house or tree,,,0,101,0,5,7,712
+122,25,goal on a house or tree,,,0,518,1,118,30,3855
+123,23,goal on a house or tree,,,0,379,1,38,28,2709
+124,24,goal on a house or tree,,,0,553,0,3,44,4209
+125,12,goal in row or column 0,,,0,100,2,71,13,549
+126,16,goal in row or column 0,,,0,152,0,39,8,1054
+127,19,path found,5,5,0,6,0,0,1,44
+128,28,goal on a house or tree,,,0,704,0,18,51,5438
+129,17,path found,13,13,0,43,1,7,6,318
+130,29,path found,10,10,0,11,0,0,0,83
+131,29,path found,3,3,0,4,0,0,1,24
+132,11,goal on a house or tree,,,0,62,0,4,16,384
+133,11,walled off,,,0,1,0,0,0,0
+134,13,path found,6,6,0,7,0,0,2,52
+135,21,goal on a house or tree,,,0,270,0,24,22,1827
+136,19,path found,5,5,0,6,0,0,0,42
+137,16,path found,15,14,0,17,0,0,0,114
+138,19,goal in row or column 0,,,0,283,0,22,34,2158
+139,14,path found,7,7,0,8,0,0,0,48
+140,18,goal in row or column 0,,,0,445,0,0,73,3444
+141,27,path found,9,9,0,10,0,0,1,74
+142,15,goal in row or column 0,,,0,173,0,4,28,1239
+143,24,goal on a house or tree,,,0,501,1,429,45,3281
+144,17,goal on a house or tree,,,0,224,0,0,49,1650
+145,15,goal on a house or tree,,,0,168,0,2,17,1220
+146,12,walled off,,,0,1,0,1,0,0
+147,18,path found,8,8,0,13,0,0,1,93
+148,29,goal on a house or tree,,,0,911,6,310,87,6805
+149,27,walled off,,,0,1,0,0,0,0
+150,14,goal in row or column 0,,,0,139,2,225,17,757
+151,22,path found,11,11,1,12,0,0,2,86
+152,17,goal on a house or tree,,,0,206,0,6,11,1542
+153,10,goal on a house or tree,,,0,1,0,0,0,0
+154,19,path found,6,6,0,7,0,0,0,49
+155,10,goal on a house or tree,,,0,41,2,64,3,177
+156,22,path found,9,9,0,10,0,0,0,68
+157,18,goal in row or column 0,,,0,258,0,0,26,1958
+158,24,path found,4,4,0,5,0,0,1,34
+159,21,path found,13,13,0,17,0,0,0,112
+160,18,goal on a house or tree,,,0,470,0,0,52,3705
+161,24,path found,20,20,0,23,1,1,2,153
+162,21,goal on a house or tree,,,0,1,0,2,0,0
+163,11,path found,2,2,0,3,0,0,0,15
+164,12,blocked by the filter,,16,0,14,1,11,7,49
+165,10,goal in row or column 0,,,0,13,5,48,4,29
+166,15,path found,12,12,1,13,0,0,4,95
+167,11,goal in row or column 0,,,0,1,0,0,0,0
+168,23,path found,2,2,0,3,0,0,0,18
+169,13,path found,7,6,0,8,0,0,1,48
+170,17,goal on a house or tree,,,0,217,0,0,11,1656
+171,26,path found,21,21,0,22,0,0,0,161
+172,19,path found,12,12,0,13,0,0,0,98
+173,15,goal in row or column 0,,,0,255,0,5,12,1953
+174,23,path found,14,14,0,15,0,0,2,112
+175,13,goal on a house or tree,,,0,1,0,0,0,0
+176,10,goal in row or column 0,,,0,1,0,1,0,0
+177,27,path found,18,18,0,19,0,0,1,153
+178,13,goal on a house or tree,,,0,103,1,91,5,537
+179,29,path found,4,4,0,5,0,0,0,36
+180,27,path found,16,15,0,26,0,0,0,201
+181,11,path found,4,4,1,5,0,2,2,16
+182,18,path found,3,3,0,4,0,0,0,25
+183,15,path found,3,3,0,4,0,0,0,24
+184,24,walled off,,,0,1,0,0,0,0
+185,10,goal on a house or tree,,,0,49,3,99,5,182
+186,23,goal in row or column 0,,,0,571,2,59,75,4273
+187,21,goal in row or column 0,,,0,434,3,29,78,3106
+188,28,path found,29,28,0,34,0,0,3,234
+189,10,blocked by the filter,,13,0,39,3,37,17,154
+190,24,path found,3,3,0,4,0,0,0,27
+191,27,path found,5,5,0,6,0,0,0,45
+192,12,goal on a house or tree,,,0,60,1,82,6,283
+193,24,path found,6,6,0,7,0,0,2,52
+194,11,path found,3,3,0,4,0,1,0,20
+195,19,path found,5,5,0,6,0,0,0,39
+196,18,goal in row or column 0,,,0,341,0,5,23,2617
+197,27,path found,5,5,0,6,0,0,0,45
+198,17,goal on a house or tree,,,0,227,0,28,31,1595
+199,14,path found,11,11,0,12,0,0,0,85
+200,19,path found,12,9,0,13,0,0,0,77
+201,10,walled off,,,0,1,0,0,0,0
+202,29,path found,17,17,0,18,0,0,0,150
+203,22,walled off,,,0,1,0,0,0,0
+204,11,goal on a house or tree,,,0,77,0,0,11,534
+205,12,goal in row or column 0,,,0,129,0,6,17,848
+206,28,path found,17,17,0,18,0,0,2,127
+207,16,path found,11,11,0,22,0,0,7,129
+208,16,path found,10,10,0,11,0,0,0,78
+209,26,path found,8,8,0,9,0,0,2,60
+210,20,path found,1,1,0,2,0,0,0,7
+211,16,path found,11,11,0,12,0,0,2,80
+212,12,goal on a house or tree,,,0,1,0,0,0,0
+213,21,goal on a house or tree,,,0,313,0,30,25,2262
+214,11,blocked by the filter,,1,0,2,0,13,0,1
+215,16,path found,1,1,0,2,0,0,0,9
+216,26,path found,20,19,1,21,0,0,2,155
+217,28,path found,12,12,0,21,0,0,1,154
+218,23,path found,11,11,1,12,0,0,1,95
+219,11,blocked by the filter,,11,0,2,0,4,0,2
+220,29,path found,18,18,0,28,0,0,2,206
+221,22,path found,11,11,0,14,0,0,2,84
+222,16,goal on a house or tree,,,0,178,0,0,9,1316
+223,27,path found,13,13,0,14,0,0,0,105
+224,17,goal on a house or tree,,,0,208,0,0,11,1587
+225,13,path found,11,10,0,21,3,34,0,103
+226,10,goal on a house or tree,,,0,63,0,7,13,414
+227,10,path found,6,6,1,13,0,13,2,53
+228,15,path found,9,9,2,16,0,0,4,105
+229,23,goal on a house or tree,,,0,337,0,14,12,2447
+230,10,goal on a house or tree,,,0,56,1,101,7,269
+231,26,path found,9,9,0,10,0,0,1,66
+232,15,path found,4,4,0,5,0,0,0,30
+233,17,path found,12,12,0,13,0,0,1,77
+234,18,goal on a house or tree,,,0,247,0,2,8,1860
+235,27,path found,15,12,0,17,0,0,0,112
+236,11,path found,4,4,1,5,0,0,0,33
+237,22,path found,9,9,0,10,0,0,0,59
+238,13,path found,5,5,0,6,0,1,0,33
+239,18,path found,7,7,0,8,0,0,1,61
+240,25,walled off,,,0,1,0,0,0,0
+241,22,path found,7,7,0,8,0,0,0,63
+242,24,path found,22,21,0,31,0,0,3,231
+243,28,path found,11,11,0,12,0,0,3,96
+244,20,goal on a house or tree,,,0,264,4,140,23,1726
+245,21,path found,16,16,0,38,0,0,6,233
+246,14,goal in row or column 0,,,0,132,0,0,10,913
+247,21,goal on a house or tree,,,0,307,5,283,47,2007
+248,21,path found,1,1,0,2,0,0,0,9
+249,26,path found,12,12,0,13,0,0,2,86
+250,24,path found,24,21,0,25,0,0,0,178
+251,21,goal on a house or tree,,,0,430,2,194,44,3096
+252,24,path found,10,10,0,19,0,0,1,135
+253,21,path found,19,19,0,39,0,0,6,270
+254,16,walled off,,,0,1,0,0,0,0
+255,29,goal on a house or tree,,,0,1036,0,51,66,8315
+256,10,goal in row or column 0,,,0,56,2,50,7,291
+257,16,path found,10,10,0,13,0,0,1,78
+258,17,path found,1,1,0,2,0,0,0,9
+259,18,path found,16,16,0,17,0,0,0,118
+260,20,path found,9,9,0,10,0,0,2,75
+261,10,path found,2,2,0,3,1,1,0,7
+262,23,path found,5,5,0,6,0,0,2,39
+263,15,path found,6,6,0,7,0,1,0,45
+264,24,goal on a house or tree,,,0,396,2,119,42,2813
+265,24,path found,13,13,0,34,0,0,3,248
+266,28,path found,10,10,0,11,0,0,3,84
+267,19,path found,14,14,0,21,0,0,0,156
+268,25,goal on a house or tree,,,0,1,0,0,0,0
+269,18,path found,3,3,0,4,0,0,0,27
+270,10,goal on a house or tree,,,0,7,2,21,0,11
+271,19,path found,8,8,0,9,0,0,0,60
+272,28,walled off,,,0,1,0,0,0,0
+273,25,path found,3,3,0,4,0,0,1,26
+274,28,path found,2,2,0,3,0,0,1,14
+275,24,path found,19,19,0,20,0,0,4,136
+276,12,goal on a house or tree,,,0,117,0,1,28,750
+277,12,path found,1,1,0,2,0,0,1,3
+278,10,path found,3,3,0,4,0,0,0,19
+279,27,goal on a house or tree,,,0,540,0,2,59,4103
+280,15,path found,10,10,0,11,0,0,0,60
+281,26,path found,8,8,0,9,0,0,0,65
+282,18,goal in row or column 0,,,0,286,0,2,13,2156
+283,25,goal on a house or tree,,,0,496,0,0,43,3827
+284,22,path found,12,12,1,13,0,9,3,73
+285,11,goal on a house or tree,,,0,69,0,9,17,400
+286,23,goal on a house or tree,,,0,517,2,159,40,3594
+287,21,goal on a house or tree,,,0,297,1,56,28,2105
+288,12,path found,6,6,1,10,2,14,2,52
+289,25,path found,9,9,1,10,0,0,5,52
+290,22,path found,7,7,0,8,0,0,3,53
+291,25,path found,13,13,0,14,0,0,0,105
+292,22,path found,7,7,0,8,0,0,0,56
+293,16,goal on a house or tree,,,0,203,0,0,28,1506
+294,23,path found,3,3,0,4,0,0,2,18
+295,10,path found,2,2,0,3,0,1,2,10
+296,13,goal in row or column 0,,,0,143,0,1,14,994
+297,16,goal in row or column 0,,,0,254,3,244,31,1695
+298,22,path found,2,2,0,3,0,0,0,10
+299,20,path found,12,12,0,13,0,0,0,90
+300,27,path found,11,11,0,12,0,0,0,89
+301,10,goal in row or column 0,,,0,69,1,16,16,380
+302,13,path found,8,8,0,9,0,0,0,65
+303,28,path found,16,16,0,17,0,0,0,119
+304,20,blocked by the filter,,24,0,324,0,126,30,2305
+305,19,path found,10,10,0,11,0,0,0,73
+306,10,goal on a house or tree,,,0,1,0,1,0,1
+307,27,path found,21,21,0,29,0,0,9,206
+308,12,path found,7,7,0,8,0,0,4,51
+309,11,goal on a house or tree,,,0,2,0,2,0,3
+310,11,walled off,,,0,1,0,1,0,0
+311,14,path found,5,5,0,6,0,0,0,42
+312,10,path found,2,2,0,3,0,1,0,14
+313,18,goal in row or column 0,,,0,349,0,1,22,2758
+314,18,goal on a house or tree,,,0,239,0,0,26,1799
+315,19,path found,8,8,0,9,0,0,0,72
+316,10,goal on a house or tree,,,0,1,0,0,0,0
+317,20,path found,7,7,0,8,0,0,1,51
+318,13,walled off,,,0,1,0,0,0,0
+319,11,walled off,,,0,1,0,0,0,0
+320,23,path found,9,9,0,13,0,0,0,95
+321,19,path found,12,12,0,13,0,0,0,93
+322,10,goal on a house or tree,,,0,1,0,0,0,0
+323,16,path found,11,11,0,12,0,0,0,99
+324,22,path found,13,13,0,14,0,0,0,112
+325,19,path found,3,3,0,4,0,0,0,27
+326,22,walled off,,,0,1,0,0,0,0
+327,13,goal on a house or tree,,,0,2,0,3,0,3
+328,28,path found,11,11,0,12,0,0,4,89
+329,19,goal in row or column 0,,,0,451,0,98,45,3437
+330,10,blocked by the filter,,6,0,3,1,10,1,3
+331,18,goal in row or column 0,,,0,543,0,38,26,4298
+332,25,path found,19,19,0,26,0,0,0,173
+333,22,walled off,,,0,1,0,0,0,0
+334,12,blocked by the filter,,12,0,73,0,8,7,447
+335,16,path found,5,5,0,6,0,0,3,37
+336,13,goal in row or column 0,,,0,157,0,1,15,1110
+337,14,path found,7,7,0,8,0,0,0,44
+338,25,path found,16,16,0,17,0,0,0,142
+339,17,path found,13,13,0,14,0,0,4,102
+340,14,blocked by the filter,,11,0,7,0,24,0,17
+341,29,path found,3,3,0,4,0,0,0,27
+342,29,goal on a house or tree,,,0,722,0,80,71,5608
+343,27,path found,10,10,0,12,0,0,0,72
+344,26,path found,19,19,1,20,0,0,3,152
+345,26,path found,9,9,0,28,0,0,7,188
+346,23,path found,2,2,0,3,0,0,0,18
+347,27,path found,5,5,0,6,0,0,0,43
+348,29,path found,18,18,1,19,0,0,5,138
+349,20,goal on a house or tree,,,0,441,0,0,57,3308
+350,20,path found,5,5,0,6,1,9,0,34
+351,12,path found,4,4,0,5,0,1,0,20
+352,12,path found,11,11,0,19,0,0,5,131
+353,21,path found,18,18,0,55,0,1,9,375
+354,11,path found,1,1,0,2,0,2,0,4
+355,12,goal on a house or tree,,,0,81,0,27,21,452
+356,10,goal on a house or tree,,,0,1,0,2,0,0
+357,18,path found,4,4,0,5,0,0,0,34
+358,19,path found,0,0,0,1,0,0,0,0
+359,14,path found,7,7,0,8,0,0,0,51
+360,10,blocked by the filter,,16,0,29,0,32,12,107
+361,18,path found,5,5,0,6,0,0,0,39
+362,11,goal on a house or tree,,,0,1,0,0,0,0
+363,23,path found,5,5,0,6,0,0,0,44
+364,24,path found,8,8,0,14,0,0,1,99
+365,28,goal on a house or tree,,,0,871,0,8,65,6694
+366,19,goal in row or column 0,,,0,384,0,1,28,3093
+367,24,path found,6,6,0,7,0,0,0,45
+368,15,goal on a house or tree,,,0,179,0,126,11,1176
+369,24,path found,16,16,0,17,0,0,4,115
+370,18,walled off,,,0,1,0,0,0,0
+371,23,path found,7,7,0,8,0,0,1,57
+372,25,path found,16,16,0,17,0,0,0,117
+373,24,path found,19,19,0,32,0,0,6,201
+374,17,goal in row or column 0,,,0,244,0,141,19,1661
+375,13,path found,13,13,0,15,0,0,3,87
+376,22,path found,10,10,0,14,0,0,1,93
+377,25,goal on a house or tree,,,0,451,0,0,50,3338
+378,15,path found,5,5,1,7,0,0,3,43
+379,26,path found,16,16,0,17,0,0,1,126
+380,20,path found,9,9,0,10,0,0,0,49
+381,19,path found,4,4,0,5,0,0,0,36
+382,21,path found,12,12,0,13,0,0,1,97
+383,13,goal on a house or tree,,,0,101,1,13,7,613
+384,16,goal on a house or tree,,,0,236,0,11,23,1752
+385,23,goal in row or column 0,,,0,372,1,76,23,2507
+386,11,goal in row or column 0,,,0,69,2,21,18,383
+387,25,blocked by the filter,,20,0,1,0,2,0,0
+388,28,goal in row or column 0,,,0,630,0,0,59,4810
+389,16,walled off,,,0,1,0,0,0,0
+390,19,path found,13,13,0,14,0,49,0,61
+391,20,goal in row or column 0,,,0,344,1,32,45,2454
+392,21,path found,12,12,0,18,0,1,2,118
+393,18,path found,14,14,1,22,0,0,1,148
+394,29,goal in row or column 0,,,0,1401,0,0,87,11462
+395,23,path found,16,16,1,17,0,0,2,115
+396,26,path found,6,6,0,7,0,0,0,50
+397,10,goal in row or column 0,,,0,1,0,0,0,0
+398,27,path found,10,10,0,11,0,0,2,78
+399,24,path found,2,2,0,3,0,0,0,15
+400,25,goal on a house or tree,,,0,633,1,88,56,4763
+401,22,goal on a house or tree,,,0,1,0,0,0,0
+402,15,path found,8,8,0,9,0,0,3,60
+403,28,path found,9,9,2,10,0,0,4,77
+404,17,walled off,,,0,1,0,0,0,0
+405,23,goal on a house or tree,,,0,453,0,54,30,3323
+406,29,path found,6,6,0,7,0,0,0,52
+407,28,path found,6,6,0,7,0,0,0,51
+408,12,goal on a house or tree,,,0,107,0,7,20,712
+409,21,goal on a house or tree,,,0,285,0,11,63,1969
+410,24,goal in row or column 0,,,0,462,0,0,68,3560
+411,22,goal on a house or tree,,,0,443,3,111,54,3041
+412,28,goal on a house or tree,,,0,637,0,2,61,4914
+413,17,path found,2,2,0,3,0,0,0,13
+414,14,path found,5,5,0,6,0,0,1,41
+415,19,path found,6,6,0,7,0,0,2,50
+416,22,path found,14,14,0,15,0,0,0,111
+417,29,goal on a house or tree,,,0,1,0,0,0,0
+418,19,path found,9,9,0,10,0,3,0,58
+419,28,path found,15,15,0,16,0,0,0,116
+420,27,path found,8,8,1,9,0,5,1,56
+421,22,path found,9,9,0,10,0,0,0,79
+422,20,path found,4,4,0,5,0,2,0,26
+423,24,path found,22,22,1,41,1,31,1,262
+424,26,path found,12,12,0,20,0,0,0,151
+425,23,goal on a house or tree,,,0,439,0,8,30,3133
+426,20,path found,12,12,0,15,0,0,0,113
+427,12,goal on a house or tree,,,0,85,0,18,20,503
+428,22,goal on a house or tree,,,0,17,1,36,1,46
+429,11,blocked by the filter,,2,0,1,0,2,0,0
+430,25,path found,17,17,0,18,0,0,0,143
+431,28,path found,19,18,0,20,0,0,0,156
+432,16,goal in row or column 0,,,0,96,6,178,12,573
+433,16,walled off,,,0,1,0,0,0,0
+434,27,path found,4,4,0,5,0,0,1,34
+435,12,goal on a house or tree,,,0,102,0,8,8,633
+436,25,path found,17,15,0,19,1,6,0,124
+437,21,path found,11,11,0,12,0,0,0,91
+438,14,path found,4,4,0,5,0,0,0,35
+439,27,path found,5,5,0,6,0,0,1,41
+440,29,path found,3,3,0,4,0,0,2,25
+441,23,path found,6,6,0,7,0,0,1,53
+442,12,goal on a house or tree,,,0,87,0,7,12,542
+443,26,goal on a house or tree,,,0,586,0,9,66,4546
+444,13,path found,4,4,0,5,0,2,2,27
+445,13,path found,11,10,0,12,0,0,2,75
+446,12,walled off,,,0,1,0,0,0,0
+447,11,path found,7,7,1,8,0,7,1,40
+448,11,goal in row or column 0,,,0,4,0,4,0,5
+449,22,path found,8,8,0,9,0,0,0,71
+450,15,path found,13,13,0,14,0,0,1,103
+451,15,goal on a house or tree,,,0,146,1,18,22,979
+452,20,goal in row or column 0,,,0,124,7,204,19,677
+453,28,path found,0,0,0,1,0,0,0,0
+454,19,path found,5,5,0,6,0,6,0,30
+455,26,path found,14,14,1,15,0,0,3,105
+456,15,goal on a house or tree,,,0,157,0,4,13,1106
+457,12,path found,7,7,2,8,0,1,1,44
+458,18,path found,5,5,0,6,0,0,1,39
+459,28,path found,24,24,1,25,0,0,4,183
+460,20,goal on a house or tree,,,0,270,5,296,12,1558
+461,11,goal on a house or tree,,,0,1,0,1,0,0
+462,10,goal on a house or tree,,,0,51,4,52,16,249
+463,26,path found,10,10,0,11,0,0,2,75
+464,25,path found,15,15,0,23,0,0,1,142
+465,24,path found,20,20,0,21,0,0,3,167
+466,20,goal in row or column 0,,,0,284,8,356,34,1608
+467,20,path found,6,6,0,7,0,0,2,47
+468,23,goal on a house or tree,,,0,402,1,91,27,2995
+469,17,goal in row or column 0,,,0,224,0,0,18,1668
+470,11,goal on a house or tree,,,0,1,0,1,0,0
+471,28,path found,17,17,2,18,0,0,4,134
+472,28,goal in row or column 0,,,0,618,2,40,50,4733
+473,16,goal in row or column 0,,,0,374,0,74,20,2805
+474,10,goal in row or column 0,,,0,1,0,3,0,0
+475,11,goal on a house or tree,,,0,35,1,138,3,98
+476,23,path found,13,13,0,14,0,0,0,96
+477,12,path found,3,3,0,4,0,0,0,21
+478,12,goal in row or column 0,,,0,1,0,0,0,0
+479,14,path found,4,4,0,5,0,0,0,32
+480,10,walled off,,,0,1,0,0,0,0
+481,24,path found,22,22,0,26,0,0,0,195
+482,18,path found,4,4,0,5,0,0,0,36
+483,26,path found,8,8,0,17,0,0,0,121
+484,18,path found,8,8,0,9,0,0,1,61
+485,26,walled off,,,0,1,0,0,0,0
+486,14,path found,9,9,0,25,0,0,2,194
+487,11,goal in row or column 0,,,0,56,0,79,9,291
+488,17,path found,6,6,1,7,0,0,1,52
+489,15,path found,3,3,0,4,0,0,0,17
+490,13,path found,6,6,0,7,0,1,0,26
+491,23,path found,14,12,1,17,0,0,4,112
+492,22,goal in row or column 0,,,0,538,0,129,72,3826
+493,28,path found,7,7,0,8,0,0,0,56
+494,22,blocked by the filter,,6,0,2,0,3,0,1
+495,23,path found,14,2,0,37,0,34,0,207
+496,17,path found,16,14,0,17,0,0,0,117
+497,22,path found,16,16,0,27,0,0,1,169
+498,19,path found,9,9,0,16,0,0,0,115
+499,11,goal in row or column 0,,,0,1,0,0,0,0
+500,11,path found,9,7,0,11,0,22,1,38
+501,17,goal in row or column 0,,,0,1,0,3,0,0
+502,29,goal on a house or tree,,,0,710,3,49,44,5603
+503,16,goal on a house or tree,,,0,174,0,3,19,1233
+504,17,path found,11,11,0,24,0,0,3,156
+505,19,path found,13,13,0,75,0,0,1,588
+506,24,path found,15,14,0,17,0,0,1,99
+507,26,path found,8,8,0,9,0,0,0,70
+508,15,path found,9,9,1,10,0,0,3,65
+509,26,path found,14,14,1,15,0,0,6,97
+510,17,goal on a house or tree,,,0,381,1,37,58,2937
+511,15,goal in row or column 0,,,0,141,0,35,23,972
+512,13,goal in row or column 0,,,0,86,0,54,6,515
+513,17,path found,5,5,0,9,0,0,1,56
+514,16,path found,10,10,0,11,0,0,0,87
+515,19,path found,9,9,0,10,0,0,0,66
+516,23,walled off,,,0,4,0,0,0,8
+517,11,goal in row or column 0,,,0,1,0,1,0,0
+518,19,path found,1,1,0,2,0,0,0,9
+519,27,path found,15,15,0,18,0,0,0,131
+520,22,path found,7,7,0,8,0,0,0,50
+521,28,path found,15,15,0,46,0,0,3,363
+522,21,goal on a house or tree,,,0,264,7,217,45,1540
+523,17,path found,9,9,0,10,0,0,0,75
+524,16,path found,2,2,0,3,0,0,0,15
+525,20,blocked by the filter,,7,0,55,4,131,8,250
+526,20,path found,2,2,0,3,0,0,0,15
+527,19,path found,3,3,0,4,0,0,2,25
+528,22,goal on a house or tree,,,0,393,0,8,86,2814
+529,19,path found,14,14,0,15,0,0,0,121
+530,11,path found,8,7,0,10,0,0,0,60
+531,10,path found,0,0,0,1,0,0,0,0
+532,20,path found,16,16,0,21,0,0,1,141
+533,14,path found,6,6,0,9,0,0,5,45
+534,23,blocked by the filter,,10,0,1,0,1,0,0
+535,15,goal on a house or tree,,,0,176,0,0,10,1293
+536,24,path found,11,11,0,18,0,0,0,135
+537,22,path found,4,4,0,5,0,0,0,23
+538,12,goal in row or column 0,,,0,53,4,124,8,174
+539,22,goal on a house or tree,,,0,523,0,0,72,4216
+540,29,goal on a house or tree,,,0,681,0,4,44,5242
+541,16,path found,7,7,0,8,0,0,0,55
+542,26,path found,16,16,0,17,0,0,0,115
+543,17,goal on a house or tree,,,0,1,0,0,0,0
+544,13,goal on a house or tree,,,0,18,0,73,1,46
+545,22,path found,11,11,0,13,0,6,0,71
+546,11,goal on a house or tree,,,0,2,0,4,0,2
+547,25,path found,18,18,0,19,0,0,0,145
+548,15,goal on a house or tree,,,0,155,2,43,39,995
+549,23,path found,22,22,0,33,0,0,1,237
+550,15,path found,2,2,0,3,0,0,0,12
+551,12,path found,11,11,1,17,0,2,7,90
+552,12,path found,10,10,1,11,0,0,3,67
+553,20,path found,3,3,0,4,0,0,0,27
+554,17,path found,16,16,0,19,0,0,1,117
+555,24,goal on a house or tree,,,0,1,0,0,0,0
+556,25,goal on a house or tree,,,0,473,1,129,20,3518
+557,12,goal in row or column 0,,,0,1,0,0,0,0
+558,19,path found,11,11,0,12,0,0,1,93
+559,13,path found,7,7,2,14,0,8,5,60
+560,20,goal in row or column 0,,,0,388,0,0,62,2855
+561,27,goal on a house or tree,,,0,725,9,679,55,5048
+562,21,goal on a house or tree,,,0,52,0,149,0,194
+563,11,goal on a house or tree,,,0,71,1,14,22,442
+564,27,path found,11,11,0,12,0,0,4,87
+565,14,path found,10,10,0,22,0,0,7,161
+566,18,path found,5,5,0,6,0,0,0,36
+567,13,goal in row or column 0,,,0,120,0,0,19,858
+568,16,goal in row or column 0,,,0,202,0,14,21,1513
+569,12,goal on a house or tree,,,0,1,0,0,0,0
+570,22,blocked by the filter,,6,0,1,0,5,0,0
+571,19,path found,10,10,0,11,0,0,0,89
+572,26,path found,19,19,1,20,0,0,6,162
+573,10,goal in row or column 0,,,0,40,1,26,6,199
+574,21,goal on a house or tree,,,0,352,0,0,40,2646
+575,25,path found,4,4,0,5,0,0,0,36
+576,29,path found,21,21,0,22,0,0,0,143
+577,13,goal on a house or tree,,,0,95,13,162,14,449
+578,23,path found,12,12,0,13,0,0,0,91
+579,26,path found,10,10,0,11,0,0,0,62
+580,10,goal in row or column 0,,,0,54,4,52,13,244
+581,11,goal on a house or tree,,,0,1,0,0,0,0
+582,22,goal on a house or tree,,,0,346,0,30,26,2411
+583,11,goal on a house or tree,,,0,1,0,0,0,0
+584,11,goal on a house or tree,,,0,62,1,3,10,368
+585,26,path found,8,8,1,11,0,0,0,68
+586,27,goal on a house or tree,,,0,592,2,80,50,4435
+587,28,path found,10,10,0,11,0,0,0,87
+588,24,path found,10,10,0,11,0,0,0,80
+589,10,goal on a house or tree,,,0,1,0,2,0,1
+590,20,goal on a house or tree,,,0,1,0,0,0,0
+591,15,path found,7,7,0,8,0,0,0,60
+592,16,goal on a house or tree,,,0,189,0,1,17,1417
+593,22,path found,10,10,0,11,0,0,0,66
+594,25,path found,6,6,0,7,0,0,1,52
+595,21,path found,10,10,1,13,0,0,4,79
+596,23,goal on a house or tree,,,0,517,0,43,50,3962
+597,10,goal on a house or tree,,,0,2,0,7,0,1
+598,25,goal on a house or tree,,,0,1,0,2,0,0
+599,27,path found,10,10,0,11,0,0,0,80
+600,14,path found,8,8,1,9,0,0,1,61
+601,19,path found,12,12,1,13,0,0,1,107
+602,19,goal on a house or tree,,,0,290,1,28,22,2157
+603,21,walled off,,,0,1,0,0,0,0
+604,22,path found,2,2,0,3,0,0,0,18
+605,20,path found,12,12,1,13,0,0,1,85
+606,15,path found,4,4,0,5,0,0,0,34
+607,16,path found,6,6,1,7,0,0,3,42
+608,23,goal on a house or tree,,,0,349,0,62,46,2412
+609,12,path found,13,11,0,25,0,2,3,141
+610,13,goal on a house or tree,,,0,112,0,1,26,724
+611,24,goal in row or column 0,,,0,688,0,7,73,5337
+612,15,path found,10,7,1,12,0,4,2,65
+613,12,goal on a house or tree,,,0,89,0,1,34,582
+614,23,path found,10,10,0,11,0,0,0,81
+615,28,goal in row or column 0,,,0,634,0,0,34,5046
+616,29,path found,17,17,0,18,0,0,2,118
+617,24,path found,5,5,0,6,0,1,0,38
+618,27,path found,2,2,0,3,0,0,0,13
+619,24,path found,10,9,0,11,0,0,0,55
+620,13,path found,11,11,1,22,0,0,2,136
+621,13,walled off,,,0,5,0,5,0,14
+622,15,goal on a house or tree,,,0,139,0,4,25,958
+623,24,path found,7,7,0,9,0,0,0,55
+624,20,path found,11,11,0,12,0,0,0,84
+625,29,goal on a house or tree,,,0,679,2,93,37,5277
+626,27,path found,19,19,0,26,0,0,0,194
+627,15,goal on a house or tree,,,0,200,5,374,11,1152
+628,21,path found,20,20,0,79,0,29,7,525
+629,22,path found,15,15,0,16,0,0,0,103
+630,25,path found,20,20,0,21,0,8,2,157
+631,27,goal on a house or tree,,,0,842,0,0,111,6869
+632,20,path found,12,12,0,22,0,0,1,160
+633,22,path found,9,9,0,10,0,6,0,53
+634,10,goal on a house or tree,,,0,1,0,1,0,0
+635,25,path found,21,21,0,24,0,0,0,161
+636,26,path found,17,17,0,18,0,0,0,144
+637,13,goal on a house or tree,,,0,42,2,150,3,133
+638,22,path found,17,17,0,26,0,0,2,152
+639,23,path found,12,12,0,13,0,0,0,78
+640,27,goal on a house or tree,,,0,598,0,0,36,4784
+641,21,path found,6,6,0,7,0,0,0,40
+642,17,path found,4,4,0,5,0,0,0,33
+643,22,goal in row or column 0,,,0,501,1,5,36,3790
+644,23,path found,5,5,0,6,0,0,2,36
+645,11,walled off,,,0,6,0,15,0,17
+646,29,goal in row or column 0,,,0,923,0,12,66,7593
+647,21,path found,11,11,0,12,0,0,1,72
+648,11,goal on a house or tree,,,0,37,0,65,2,174
+649,24,path found,11,11,0,12,0,0,4,78
+650,24,goal on a house or tree,,,0,478,0,3,41,3820
+651,29,path found,12,12,0,13,0,0,0,84
+652,18,path found,6,6,2,7,0,0,3,49
+653,12,path found,3,3,0,4,0,2,1,20
+654,10,path found,5,5,0,6,0,2,0,34
+655,17,path found,7,7,0,8,0,0,0,56
+656,21,path found,11,11,0,17,0,0,3,94
+657,20,path found,16,16,0,52,0,0,6,384
+658,16,goal on a house or tree,,,0,190,0,0,34,1383
+659,17,path found,18,18,0,56,0,1,3,380
+660,18,goal on a house or tree,,,0,272,2,108,25,1847
+661,27,path found,17,16,1,18,0,0,2,136
+662,20,goal on a house or tree,,,0,196,0,321,14,1014
+663,24,path found,18,17,0,19,0,0,2,151
+664,19,path found,12,12,0,13,0,0,0,76
+665,19,path found,7,7,0,12,0,0,0,80
+666,22,goal on a house or tree,,,0,357,2,94,43,2554
+667,25,goal on a house or tree,,,0,1,0,0,0,0
+668,13,path found,9,9,0,10,0,11,1,51
+669,19,path found,17,17,2,44,0,7,7,258
+670,28,path found,10,10,0,11,0,0,1,87
+671,29,path found,7,7,0,8,0,0,1,45
+672,27,path found,6,6,0,7,0,0,0,50
+673,19,path found,9,9,0,10,0,0,0,72
+674,27,path found,12,12,0,19,0,0,0,134
+675,19,path found,5,5,0,6,0,0,0,40
+676,12,goal on a house or tree,,,0,1,0,3,0,0
+677,10,walled off,,,0,1,0,2,0,0
+678,27,path found,20,20,0,21,0,0,3,163
+679,12,walled off,,,0,1,0,0,0,0
+680,22,walled off,,,0,1,0,0,0,0
+681,27,path found,6,6,0,7,0,0,1,45
+682,15,path found,12,10,1,13,0,0,6,75
+683,27,path found,18,18,1,19,0,0,5,136
+684,19,path found,8,8,0,9,0,0,0,69
+685,27,path found,20,20,1,28,0,0,1,227
+686,20,goal on a house or tree,,,0,350,2,100,54,2465
+687,24,walled off,,,0,1,0,0,0,0
+688,27,goal in row or column 0,,,0,1006,0,10,83,7942
+689,12,goal on a house or tree,,,0,73,0,4,10,495
+690,21,walled off,,,0,1,0,0,0,0
+691,18,path found,7,7,0,8,0,0,0,53
+692,10,walled off,,,0,1,0,0,0,0
+693,28,path found,17,16,0,19,0,0,0,138
+694,23,path found,18,18,0,41,0,0,0,314
+695,28,path found,18,18,0,48,0,0,0,369
+696,17,path found,6,6,1,7,0,0,2,49
+697,12,path found,5,5,0,6,0,0,1,39
+698,20,blocked by the filter,,1,0,1,0,1,0,0
+699,15,path found,13,13,0,15,0,0,5,91
+700,17,path found,14,14,0,19,0,0,1,136
+701,16,path found,10,10,0,11,0,0,2,86
+702,28,goal on a house or tree,,,0,671,0,0,65,5375
+703,10,goal on a house or tree,,,0,17,2,36,3,51
+704,25,path found,8,8,0,9,0,0,0,65
+705,27,path found,7,7,0,8,0,0,0,55
+706,11,goal on a house or tree,,,0,1,0,1,0,0
+707,13,goal on a house or tree,,,0,1,0,3,0,0
+708,18,walled off,,,0,1,0,0,0,0
+709,25,path found,5,5,0,6,0,0,2,37
+710,16,path found,12,12,2,13,0,0,4,81
+711,11,goal in row or column 0,,,0,65,2,82,14,360
+712,23,path found,6,6,0,7,0,0,1,34
+713,23,goal on a house or tree,,,0,389,0,3,56,2879
+714,10,goal on a house or tree,,,0,1,0,0,0,0
+715,24,goal on a house or tree,,,0,381,1,52,56,2730
+716,21,path found,9,9,0,13,0,1,0,78
+717,13,path found,11,11,0,14,0,0,0,95
+718,12,goal on a house or tree,,,0,83,2,49,6,486
+719,24,path found,17,17,0,36,0,0,5,245
+720,25,path found,3,3,0,4,0,0,0,26
+721,27,blocked by the filter,,15,0,466,12,1095,20,2643
+722,18,path found,17,17,0,22,0,3,0,143
+723,25,goal on a house or tree,,,0,746,0,17,115,5821
+724,16,path found,15,15,0,16,0,0,2,115
+725,19,path found,8,8,0,9,0,0,2,61
+726,23,goal in row or column 0,,,0,627,0,0,109,4893
+727,14,path found,0,0,0,1,0,0,0,0
+728,15,path found,7,7,0,8,0,0,0,47
+729,17,goal on a house or tree,,,0,1,0,0,0,0
+730,14,path found,5,5,0,6,0,0,1,42
+731,15,path found,7,7,0,8,0,0,2,50
+732,13,goal on a house or tree,,,0,35,0,82,1,149
+733,24,walled off,,,0,1,0,0,0,0
+734,10,goal on a house or tree,,,0,4,2,18,0,5
+735,26,path found,14,10,0,24,0,45,0,130
+736,27,path found,3,3,0,4,0,0,0,27
+737,19,path found,12,12,0,13,0,0,0,102
+738,17,walled off,,,0,1,0,0,0,0
+739,27,path found,18,17,0,19,0,0,1,128
+740,12,goal on a house or tree,,,0,94,0,0,18,621
+741,18,blocked by the filter,,13,0,1,0,2,0,0
+742,20,path found,9,9,0,10,0,0,0,67
+743,18,path found,4,4,0,5,0,0,0,23
+744,14,goal on a house or tree,,,0,142,0,116,8,873
+745,19,path found,14,14,0,32,0,0,4,246
+746,22,path found,11,11,0,12,0,0,0,51
+747,15,path found,18,18,1,69,0,23,8,445
+748,11,walled off,,,0,1,0,1,0,0
+749,29,path found,8,8,0,9,0,0,0,72
+750,14,path found,7,7,0,8,0,18,3,34
+751,16,path found,6,6,1,7,0,0,1,47
+752,21,path found,10,10,0,11,0,0,0,70
+753,22,path found,7,7,0,10,0,0,0,63
+754,15,goal on a house or tree,,,0,161,1,126,25,965
+755,21,path found,7,7,0,8,0,0,0,51
+756,11,walled off,,,0,1,0,0,0,0
+757,12,path found,0,0,0,1,0,0,0,0
+758,27,path found,14,14,0,21,0,0,2,140
+759,18,path found,3,3,0,4,0,0,0,22
+760,22,goal on a house or tree,,,0,314,1,7,36,2272
+761,16,path found,11,11,0,24,0,0,2,151
+762,18,goal in row or column 0,,,0,260,0,0,15,1970
+763,20,path found,5,5,0,6,0,0,0,18
+764,12,path found,3,3,0,4,0,0,0,17
+765,25,path found,9,8,0,13,0,13,1,57
+766,27,goal in row or column 0,,,0,658,3,395,48,4770
+767,13,goal on a house or tree,,,0,81,1,33,11,507
+768,14,path found,3,3,0,4,0,0,1,26
+769,29,path found,17,17,0,23,0,0,0,175
+770,20,goal in row or column 0,,,0,63,2,340,0,129
+771,14,walled off,,,0,1,0,0,0,0
+772,12,goal on a house or tree,,,0,1,0,2,0,0
+773,13,goal on a house or tree,,,0,1,0,0,0,0
+774,24,goal in row or column 0,,,0,378,21,497,34,2515
+775,10,goal on a house or tree,,,0,44,0,59,9,196
+776,16,path found,7,7,0,10,0,0,0,62
+777,17,goal on a house or tree,,,0,217,0,0,24,1617
+778,25,path found,15,15,0,29,0,0,0,234
+779,28,path found,8,8,1,9,0,0,3,69
+780,12,path found,7,7,3,8,0,1,4,35
+781,16,path found,13,13,1,14,0,0,9,101
+782,20,goal on a house or tree,,,0,1,0,0,0,0
+783,19,path found,9,9,0,10,0,0,0,69
+784,19,path found,7,7,0,8,0,0,1,55
+785,10,goal on a house or tree,,,0,2,1,7,0,1
+786,20,path found,18,17,0,19,0,0,2,124
+787,23,path found,2,2,0,3,0,0,1,17
+788,28,goal on a house or tree,,,0,633,0,0,39,4940
+789,29,goal on a house or tree,,,0,833,0,2,53,6522
+790,26,path found,12,12,0,13,0,0,2,85
+791,15,path found,0,0,0,1,0,0,0,0
+792,28,path found,14,13,0,16,0,0,0,116
+793,28,path found,10,10,0,24,0,0,1,156
+794,29,path found,9,9,0,10,0,0,0,76
+795,14,path found,3,3,0,4,0,0,0,27
+796,16,path found,9,9,0,10,0,0,2,79
+797,27,path found,13,13,0,14,0,0,2,105
+798,14,path found,9,9,0,18,0,0,0,141
+799,17,goal on a house or tree,,,0,214,0,0,32,1593
+800,25,goal on a house or tree,,,0,497,3,157,34,3538
+801,28,path found,17,17,0,18,0,0,2,145
+802,10,blocked by the filter,,4,0,15,2,58,1,27
+803,12,path found,9,8,0,12,0,34,0,44
+804,11,goal on a house or tree,,,0,1,0,0,0,0
+805,18,path found,19,18,0,22,0,0,2,144
+806,10,blocked by the filter,,6,0,1,0,2,0,0
+807,22,goal on a house or tree,,,0,552,1,25,95,4016
+808,24,path found,14,14,0,23,0,0,0,148
+809,23,path found,17,17,0,20,0,22,0,136
+810,18,path found,13,13,0,16,0,0,0,123
+811,16,path found,4,4,0,5,0,0,2,34
+812,21,goal in row or column 0,,,0,1,0,3,0,0
+813,11,goal on a house or tree,,,0,49,2,89,2,208
+814,15,path found,7,7,0,8,0,0,1,46
+815,10,blocked by the filter,,18,0,1,0,3,0,0
+816,14,walled off,,,0,9,1,7,2,34
+817,17,path found,13,13,0,14,0,0,0,105
+818,15,path found,5,5,0,6,0,0,0,43
+819,11,goal in row or column 0,,,0,1,0,2,0,0
+820,27,path found,16,16,0,19,0,0,2,136
+821,25,path found,9,9,1,10,0,0,1,79
+822,16,path found,4,4,0,5,0,0,0,32
+823,27,path found,18,18,0,19,0,0,0,145
+824,11,path found,3,3,0,4,0,4,0,17
+825,13,walled off,,,0,1,0,0,0,0
+826,27,path found,4,4,0,5,0,0,0,36
+827,19,path found,9,9,0,10,0,0,0,77
+828,11,goal on a house or tree,,,0,51,5,119,2,198
+829,28,path found,12,7,0,43,1,147,5,197
+830,22,path found,11,11,0,12,0,0,0,96
+831,29,goal in row or column 0,,,0,662,0,19,34,5164
+832,14,path found,3,3,0,4,0,0,0,23
+833,19,path found,2,2,0,3,0,0,0,18
+834,10,goal in row or column 0,,,0,37,5,61,7,153
+835,10,goal on a house or tree,,,0,1,0,0,0,0
+836,20,path found,16,16,0,17,0,0,3,128
+837,26,path found,17,17,0,36,0,0,6,250
+838,20,path found,4,4,0,5,0,0,0,35
+839,12,goal in row or column 0,,,0,87,0,4,10,563
+840,11,path found,5,5,0,7,0,0,2,19
+841,14,path found,5,5,0,9,0,0,1,53
+842,14,goal on a house or tree,,,0,115,1,43,11,741
+843,29,path found,17,17,0,18,0,0,0,140
+844,15,path found,10,10,1,19,0,0,4,121
+845,12,goal on a house or tree,,,0,88,0,14,14,494
+846,16,goal on a house or tree,,,0,184,0,1,15,1334
+847,11,path found,4,4,0,5,0,0,0,27
+848,26,path found,3,3,0,4,0,0,0,17
+849,19,path found,8,8,1,9,0,0,3,66
+850,14,walled off,,,0,2,0,1,0,2
+851,13,goal on a house or tree,,,0,108,0,3,28,733
+852,25,path found,4,4,0,5,0,0,0,30
+853,28,path found,22,22,0,100,0,0,3,829
+854,18,path found,7,7,0,8,0,0,0,43
+855,14,path found,5,5,0,6,0,0,0,35
+856,25,path found,11,11,0,12,0,0,0,95
+857,11,goal on a house or tree,,,0,16,0,48,1,40
+858,26,path found,12,12,1,22,0,4,3,130
+859,28,path found,18,18,0,19,0,0,0,161
+860,27,path found,18,18,0,19,0,0,2,157
+861,23,path found,10,10,0,17,0,0,0,112
+862,22,goal in row or column 0,,,0,334,0,150,38,2264
+863,12,goal on a house or tree,,,0,2,0,3,0,1
+864,19,goal in row or column 0,,,0,274,0,46,11,1991
+865,16,path found,7,7,0,8,0,0,3,46
+866,16,path found,7,7,0,10,0,0,0,50
+867,22,path found,12,12,0,13,0,30,0,60
+868,29,goal on a house or tree,,,0,676,1,48,54,5168
+869,26,path found,13,13,0,14,0,0,0,101
+870,26,path found,7,7,0,8,0,0,0,63
+871,16,path found,9,9,0,10,0,0,0,75
+872,15,path found,17,17,1,20,1,0,0,119
+873,27,goal on a house or tree,,,0,526,3,324,34,3620
+874,25,path found,25,23,0,49,0,1,3,347
+875,20,path found,15,12,0,61,0,15,2,412
+876,12,path found,6,6,0,7,0,0,1,53
+877,25,path found,22,21,0,53,0,0,0,402
+878,11,goal on a house or tree,,,0,65,0,11,7,407
+879,13,blocked by the filter,,11,0,1,0,1,0,0
+880,22,goal on a house or tree,,,0,327,3,274,37,2141
+881,10,walled off,,,0,1,0,0,0,0
+882,18,goal in row or column 0,,,0,495,2,183,22,3758
+883,18,goal on a house or tree,,,0,266,0,4,21,2031
+884,27,path found,6,6,0,7,0,0,0,38
+885,14,goal on a house or tree,,,0,5,0,8,1,11
+886,11,walled off,,,0,2,0,4,0,1
+887,29,goal on a house or tree,,,0,769,0,33,48,6159
+888,23,path found,8,8,0,9,0,0,0,59
+889,20,blocked by the filter,,8,0,1,0,5,0,0
+890,12,path found,7,7,0,8,0,0,0,58
+891,19,path found,8,8,0,16,0,0,0,103
+892,19,path found,11,11,0,12,0,0,3,88
+893,28,path found,10,10,0,11,0,0,0,88
+894,28,path found,1,1,0,2,0,0,0,6
+895,29,path found,20,20,0,21,0,0,1,151
+896,14,goal on a house or tree,,,0,122,1,141,14,715
+897,29,path found,9,9,0,10,0,0,0,77
+898,17,path found,6,6,0,7,0,0,0,48
+899,21,goal on a house or tree,,,0,567,10,355,73,3876
+900,27,path found,15,15,0,16,0,0,1,125
+901,15,goal in row or column 0,,,0,176,2,48,11,1164
+902,12,goal on a house or tree,,,0,90,0,17,14,572
+903,14,path found,4,4,0,5,0,0,0,35
+904,27,goal on a house or tree,,,0,662,8,463,41,4802
+905,18,goal on a house or tree,,,0,233,0,0,26,1686
+906,21,path found,10,9,0,11,0,0,0,65
+907,26,path found,23,23,0,176,0,0,18,1360
+908,12,goal in row or column 0,,,0,1,0,2,0,0
+909,24,goal on a house or tree,,,0,542,0,152,32,4032
+910,25,path found,12,12,0,15,0,0,0,104
+911,21,path found,19,19,0,88,0,0,7,604
+912,10,goal on a house or tree,,,0,48,0,9,7,285
+913,16,goal on a house or tree,,,0,179,0,4,34,1230
+914,22,path found,16,16,0,17,0,0,0,128
+915,20,path found,12,11,2,16,0,5,3,84
+916,22,goal on a house or tree,,,0,335,0,0,60,2349
+917,10,blocked by the filter,,6,0,58,4,72,4,295
+918,19,goal on a house or tree,,,0,313,0,0,24,2371
+919,12,goal on a house or tree,,,0,108,0,11,9,729
+920,14,path found,0,0,0,1,0,0,0,0
+921,19,path found,13,13,0,14,0,0,0,80
+922,20,walled off,,,0,1,0,0,0,0
+923,27,path found,11,11,0,12,0,0,0,99
+924,19,goal on a house or tree,,,0,342,0,0,33,2718
+925,23,goal on a house or tree,,,0,361,0,158,39,2414
+926,15,goal in row or column 0,,,0,215,0,0,34,1547
+927,27,goal on a house or tree,,,0,780,0,0,79,6032
+928,13,goal on a house or tree,,,0,1,0,0,0,0
+929,24,goal on a house or tree,,,0,497,9,345,43,3263
+930,20,goal on a house or tree,,,0,292,0,0,33,2101
+931,12,goal on a house or tree,,,0,1,0,0,0,0
+932,22,goal on a house or tree,,,0,383,5,306,58,2576
+933,15,path found,2,2,0,3,0,0,0,9
+934,26,goal on a house or tree,,,0,534,0,0,19,4079
+935,13,goal in row or column 0,,,0,134,0,3,21,892
+936,12,path found,4,4,0,5,0,0,1,17
+937,22,goal on a house or tree,,,0,1,0,3,0,0
+938,25,path found,3,3,1,4,0,0,1,26
+939,10,goal on a house or tree,,,0,2,0,3,0,1
+940,27,goal on a house or tree,,,0,833,0,11,67,6678
+941,18,path found,16,16,0,29,0,1,6,212
+942,26,path found,16,16,0,30,0,0,1,207
+943,23,path found,4,4,0,5,0,0,0,27
+944,23,goal in row or column 0,,,0,501,6,145,62,3653
+945,14,path found,9,9,0,10,0,0,0,70
+946,17,path found,5,5,0,6,0,0,1,35
+947,23,path found,7,7,0,8,0,0,0,52
+948,19,goal in row or column 0,,,0,337,2,127,31,2453
+949,15,goal in row or column 0,,,0,169,0,2,18,1251
+950,17,path found,2,2,0,3,0,0,0,15
+951,24,path found,24,24,0,26,0,0,0,184
+952,20,path found,11,11,0,12,0,8,0,58
+953,26,path found,4,4,0,5,0,0,2,33
+954,25,path found,14,14,0,15,0,0,1,114
+955,13,path found,1,1,0,2,0,0,0,9
+956,19,goal on a house or tree,,,0,279,0,0,12,2107
+957,16,path found,8,8,0,9,0,0,0,59
+958,28,goal on a house or tree,,,0,613,2,114,37,4539
+959,16,goal in row or column 0,,,0,320,0,0,48,2412
+960,26,path found,7,7,0,8,0,0,0,54
+961,27,path found,6,6,0,7,0,0,2,36
+962,23,goal on a house or tree,,,0,440,2,153,76,3125
+963,13,path found,3,3,0,4,0,0,0,24
+964,18,path found,4,4,0,5,0,0,0,32
+965,20,path found,14,14,0,15,0,0,0,123
+966,12,path found,10,10,0,11,0,0,0,63
+967,21,path found,12,12,1,14,0,0,3,87
+968,28,path found,6,6,0,7,0,0,0,30
+969,19,path found,13,13,0,23,0,6,2,150
+970,13,path found,9,7,0,20,0,59,0,58
+971,26,goal on a house or tree,,,0,653,1,1,61,4904
+972,29,path found,8,8,0,9,0,0,0,64
+973,21,path found,11,11,0,18,0,0,1,127
+974,29,path found,17,17,0,18,0,41,0,97
+975,27,path found,4,4,0,5,0,0,0,34
+976,10,goal on a house or tree,,,0,1,0,0,0,0
+977,19,path found,8,8,0,9,0,0,0,68
+978,26,path found,19,19,0,20,0,0,0,158
+979,26,path found,12,12,0,13,0,0,0,95
+980,23,path found,6,6,0,7,0,0,1,38
+981,20,path found,15,15,0,20,0,0,2,137
+982,12,path found,7,7,0,8,0,20,0,29
+983,11,goal in row or column 0,,,0,1,0,2,0,0
+984,11,goal in row or column 0,,,0,59,0,13,9,357
+985,16,path found,9,9,0,10,0,0,0,65
+986,28,walled off,,,0,700,1,32,39,5461
+987,29,path found,9,9,0,10,0,0,0,79
+988,17,path found,2,2,0,3,0,0,0,10
+989,19,path found,13,13,0,16,0,0,2,119
+990,26,path found,15,15,0,26,0,7,1,164
+991,24,path found,34,32,0,35,0,45,2,222
+992,21,path found,5,5,0,6,0,0,0,43
+993,26,path found,9,8,0,13,0,0,0,92
+994,23,goal on a house or tree,,,0,195,1,122,10,1335
+995,19,goal in row or column 0,,,0,417,0,0,23,3367
+996,24,goal on a house or tree,,,0,420,0,78,50,3088
+997,16,goal on a house or tree,,,0,183,0,1,21,1325
+998,16,path found,8,8,0,10,0,0,1,61
+999,10,path found,3,3,0,5,1,10,0,9
