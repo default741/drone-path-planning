@@ -1,0 +1,336 @@
+{
+  "original": {
+    "runs": 1000,
+    "found": 584,
+    "found_share": 0.584,
+    "found_95_interval": [
+      0.5532,
+      0.6142
+    ],
+    "reachable": 613,
+    "outcomes": {
+      "blocked by the filter": 29,
+      "goal in row or column 0": 107,
+      "goal on a house or tree": 230,
+      "path found": 584,
+      "walled off": 50
+    },
+    "shortest_paths": 536,
+    "paths_meeting_a_bird": 67,
+    "mean_expansions": 97.0,
+    "filter": {
+      "checks": 735166,
+      "flagged": 21918,
+      "flagged_with_bird": 375,
+      "checks_with_bird": 9890,
+      "precision": 0.0171,
+      "recall": 0.0379,
+      "bird_share_of_checks": 0.0135
+    }
+  },
+  "original_no_filter": {
+    "runs": 1000,
+    "found": 613,
+    "found_share": 0.613,
+    "found_95_interval": [
+      0.5824,
+      0.6427
+    ],
+    "reachable": 613,
+    "outcomes": {
+      "goal in row or column 0": 107,
+      "goal on a house or tree": 230,
+      "path found": 613,
+      "walled off": 50
+    },
+    "shortest_paths": 579,
+    "paths_meeting_a_bird": 98,
+    "mean_expansions": 101.0,
+    "filter": {
+      "checks": 760724,
+      "flagged": 0,
+      "flagged_with_bird": 0,
+      "checks_with_bird": 11004,
+      "precision": null,
+      "recall": 0.0,
+      "bird_share_of_checks": 0.0145
+    }
+  },
+  "corrected": {
+    "runs": 1000,
+    "found": 994,
+    "found_share": 0.994,
+    "found_95_interval": [
+      0.987,
+      0.9972
+    ],
+    "reachable": 998,
+    "outcomes": {
+      "blocked by the filter": 4,
+      "path found": 994,
+      "walled off": 2
+    },
+    "shortest_paths": 986,
+    "paths_meeting_a_bird": 137,
+    "mean_expansions": 25.0,
+    "filter": {
+      "checks": 193486,
+      "flagged": 1167,
+      "flagged_with_bird": 45,
+      "checks_with_bird": 2799,
+      "precision": 0.0386,
+      "recall": 0.0161,
+      "bird_share_of_checks": 0.0145
+    }
+  },
+  "corrected_no_filter": {
+    "runs": 1000,
+    "found": 998,
+    "found_share": 0.998,
+    "found_95_interval": [
+      0.9927,
+      0.9995
+    ],
+    "reachable": 998,
+    "outcomes": {
+      "path found": 998,
+      "walled off": 2
+    },
+    "shortest_paths": 998,
+    "paths_meeting_a_bird": 148,
+    "mean_expansions": 25.0,
+    "filter": {
+      "checks": 192907,
+      "flagged": 0,
+      "flagged_with_bird": 0,
+      "checks_with_bird": 2932,
+      "precision": null,
+      "recall": 0.0,
+      "bird_share_of_checks": 0.0152
+    }
+  },
+  "fix_border_cells": {
+    "runs": 1000,
+    "found": 682,
+    "found_share": 0.682,
+    "found_95_interval": [
+      0.6525,
+      0.7101
+    ],
+    "reachable": 713,
+    "outcomes": {
+      "blocked by the filter": 31,
+      "goal on a house or tree": 243,
+      "path found": 682,
+      "walled off": 44
+    },
+    "shortest_paths": 622,
+    "paths_meeting_a_bird": 82,
+    "mean_expansions": 80.7,
+    "filter": {
+      "checks": 610410,
+      "flagged": 22687,
+      "flagged_with_bird": 413,
+      "checks_with_bird": 8653,
+      "precision": 0.0182,
+      "recall": 0.0477,
+      "bird_share_of_checks": 0.0142
+    }
+  },
+  "fix_placement": {
+    "runs": 1000,
+    "found": 817,
+    "found_share": 0.817,
+    "found_95_interval": [
+      0.7918,
+      0.8397
+    ],
+    "reachable": 840,
+    "outcomes": {
+      "blocked by the filter": 23,
+      "goal in row or column 0": 139,
+      "path found": 817,
+      "walled off": 21
+    },
+    "shortest_paths": 749,
+    "paths_meeting_a_bird": 106,
+    "mean_expansions": 51.2,
+    "filter": {
+      "checks": 381265,
+      "flagged": 15869,
+      "flagged_with_bird": 320,
+      "checks_with_bird": 5684,
+      "precision": 0.0202,
+      "recall": 0.0563,
+      "bird_share_of_checks": 0.0149
+    }
+  },
+  "fix_heuristic": {
+    "runs": 1000,
+    "found": 581,
+    "found_share": 0.581,
+    "found_95_interval": [
+      0.5502,
+      0.6112
+    ],
+    "reachable": 613,
+    "outcomes": {
+      "blocked by the filter": 32,
+      "goal in row or column 0": 107,
+      "goal on a house or tree": 230,
+      "path found": 581,
+      "walled off": 50
+    },
+    "shortest_paths": 561,
+    "paths_meeting_a_bird": 70,
+    "mean_expansions": 95.2,
+    "filter": {
+      "checks": 722741,
+      "flagged": 23373,
+      "flagged_with_bird": 388,
+      "checks_with_bird": 10121,
+      "precision": 0.0166,
+      "recall": 0.0383,
+      "bird_share_of_checks": 0.014
+    }
+  },
+  "fix_houses": {
+    "runs": 1000,
+    "found": 734,
+    "found_share": 0.734,
+    "found_95_interval": [
+      0.7058,
+      0.7605
+    ],
+    "reachable": 736,
+    "outcomes": {
+      "blocked by the filter": 2,
+      "goal in row or column 0": 107,
+      "goal on a house or tree": 147,
+      "path found": 734,
+      "walled off": 10
+    },
+    "shortest_paths": 674,
+    "paths_meeting_a_bird": 95,
+    "mean_expansions": 91.6,
+    "filter": {
+      "checks": 701732,
+      "flagged": 6154,
+      "flagged_with_bird": 128,
+      "checks_with_bird": 10415,
+      "precision": 0.0208,
+      "recall": 0.0123,
+      "bird_share_of_checks": 0.0148
+    }
+  },
+  "bird_check_original": {
+    "runs": 5000,
+    "found": 3079,
+    "found_share": 0.6158,
+    "found_95_interval": [
+      0.6022,
+      0.6292
+    ],
+    "reachable": 3180,
+    "outcomes": {
+      "blocked by the filter": 101,
+      "goal in row or column 0": 542,
+      "goal on a house or tree": 1086,
+      "path found": 3079,
+      "walled off": 192
+    },
+    "shortest_paths": 2752,
+    "paths_meeting_a_bird": 399,
+    "mean_expansions": 98.9,
+    "filter": {
+      "checks": 3722357,
+      "flagged": 136304,
+      "flagged_with_bird": 2523,
+      "checks_with_bird": 53283,
+      "precision": 0.0185,
+      "recall": 0.0474,
+      "bird_share_of_checks": 0.0143
+    }
+  },
+  "bird_check_original_no_filter": {
+    "runs": 5000,
+    "found": 3180,
+    "found_share": 0.636,
+    "found_95_interval": [
+      0.6226,
+      0.6492
+    ],
+    "reachable": 3180,
+    "outcomes": {
+      "goal in row or column 0": 542,
+      "goal on a house or tree": 1086,
+      "path found": 3180,
+      "walled off": 192
+    },
+    "shortest_paths": 2980,
+    "paths_meeting_a_bird": 414,
+    "mean_expansions": 101.3,
+    "filter": {
+      "checks": 3799216,
+      "flagged": 0,
+      "flagged_with_bird": 0,
+      "checks_with_bird": 54672,
+      "precision": null,
+      "recall": 0.0,
+      "bird_share_of_checks": 0.0144
+    }
+  },
+  "bird_check_corrected": {
+    "runs": 5000,
+    "found": 4967,
+    "found_share": 0.9934,
+    "found_95_interval": [
+      0.9907,
+      0.9953
+    ],
+    "reachable": 4989,
+    "outcomes": {
+      "blocked by the filter": 22,
+      "path found": 4967,
+      "walled off": 11
+    },
+    "shortest_paths": 4921,
+    "paths_meeting_a_bird": 725,
+    "mean_expansions": 27.4,
+    "filter": {
+      "checks": 1063337,
+      "flagged": 5175,
+      "flagged_with_bird": 99,
+      "checks_with_bird": 16080,
+      "precision": 0.0191,
+      "recall": 0.0062,
+      "bird_share_of_checks": 0.0151
+    }
+  },
+  "bird_check_corrected_no_filter": {
+    "runs": 5000,
+    "found": 4989,
+    "found_share": 0.9978,
+    "found_95_interval": [
+      0.9961,
+      0.9988
+    ],
+    "reachable": 4989,
+    "outcomes": {
+      "path found": 4989,
+      "walled off": 11
+    },
+    "shortest_paths": 4989,
+    "paths_meeting_a_bird": 652,
+    "mean_expansions": 27.3,
+    "filter": {
+      "checks": 1059566,
+      "flagged": 0,
+      "flagged_with_bird": 0,
+      "checks_with_bird": 15854,
+      "precision": null,
+      "recall": 0.0,
+      "bird_share_of_checks": 0.015
+    }
+  }
+}

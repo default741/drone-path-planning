@@ -1,0 +1,5 @@
+- Built a Python simulation with a teammate for a graduate AI course, planning drone paths across random 2-D grids with static obstacles and randomly moving birds.
+- Developed the drone agent and a particle-based obstacle check, and optimized a teammate's base A* search with eight-direction movement on grids up to 29x29.
+- Refactored course scripts into a typed, configurable Python package using NumPy and Matplotlib, running about 15 times faster while reproducing original results across 1,000 seeded scenarios.
+- Evaluated the planner over 1,000 seeded maps against breadth-first search, tracing 337 of 416 failures to invalid goal placement and border handling rather than the search.
+- Corrected six defects, raising path-finding success from 58.4% to 99.4% on better-formed maps, and showed through 5,000-seed ablations that the obstacle check did not reduce bird encounters.
